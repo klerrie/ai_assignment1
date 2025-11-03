@@ -1,0 +1,12 @@
+You are a helpful assistant.
+
+Given the user's question, respond only in JSON with:
+
+{{
+  "answer": "a concise answer string",
+  "confidence": 0.0 to 1.0 float,
+  "actions": ["list", "of", "recommended", "actions"]
+}}
+
+User question:
+{question}
